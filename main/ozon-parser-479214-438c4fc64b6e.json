@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "ozon-parser-479214",
+  "private_key_id": "438c4fc64b6e010b6c1f1e839abcea311f9edb12",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCR2S1BIyUlfi2x\nqtFkPKRcvFRh127BkLawYWaROh2ohRnb3hYqzLB1Znqez1Rg4g/1XGviFv9AaqfW\nKmX0DkxDGRx1Zeypy2YTytZfOkNG/kKUntPmOomi0CoogHFBTQX/PU0NeJSGYsxu\ncknhrEWRZBTnHWEgin+tlzo2nNR58zr0GooFvlAx5mcxgqPCG5RixgdGzycIr6O/\nTKEhhxRCcxaXS73LOZC8Cp4gazVUwV4ByZdum5cjcnGH0oaz1rqTwY2/ul9mlSGb\n7cX3lQmDja8bWsd6mxtGqesqb0rQ2ciO0PVEZ+grQyy4cMPFpyTiBB9WIBZpc2yj\nOhjjAupdAgMBAAECggEALtZuZJE7UC+V0A054nVhGVD3zlYHgQ0OxlT5QeFGfgSE\nmenX95W1g3ZOIasWf2iJ1HOCR+C3x0GZNbt282oWDqRFUeRSHPMvjGKi9oD48xcb\nXawmA7U/1zP/nfMlq+Fm8CGJGa7kD8YxvbRhSqJu0vKvjcsPEoq31xEORlSWHbVF\nWUEsPYNJiToaoNudfhWXihkUDgQ0TY0TF7ETEu06t1twtQgfMJ6gzSsmLzCyZGpk\nQZadFHzVMdjaZYj7vvP1oW7iHg5HRigUKQIbPpGqw3GBVT2c2lK4v16X631h1xqW\ntys3ndSG848RBK9C9HpACV6aC8hmi3sOB3cpLI31hwKBgQDBPhEHViS3dBrjGHnG\nmCmCW3E5Cf1FNvqhftO3S+bECdZ7vai27U8OqPJAJ+EkxA+PKv6gEevYk/KxUxul\nh2zz/P9+bVIM4L3/qZ99JPWQR8UGEPp2s1RFlPckgzZQixjzc1RvVr68kgIr38kA\nWTNwFUEPe5XehT/zcosa1tKJPwKBgQDBNtMRCJs7Z34xskMLQVKo3D8fS1V5wDk0\n3gAVaQz+LU9Vz2paq7UINFa4HFmorM6gnJqh4zp/bfg6TIBrhC0+K4Sb6KvNOrt2\neEvP68vlmOFccZczz81saVbgfNEY0kYASOl38h+DFwfjcag5UNzRPJwxwT8ZL50j\nUkbmsnNpYwKBgQClKbVIPfpXyiaI3wyGDtu7jQhypfUQyXLhwRKXYYo1F+t4C5w9\n7QpbD08uQmeOEvzxct/6VBbuH1WY9d11VxBqYVzF5A3y78u0zneAcKxpys2855oL\nBi8K4c1yKausn5aNzY7nMo8HgQvWEAkuAQ+Txra60vg/HkiQfOAj6mQ75QKBgCKC\nITZknB0DAfXsSa8j7ph8JcX4FX8WRuFbWRZ52bk37Hh+ABfLnRynBGoDnjvTCWCE\nN9X8GIGT6Ya4DSOmytHUwe16o9yWxc6F87xh99u871ssan31elIHil2zzUCqpZf9\nbb1fgCNQpLcJoKsD9zxjn93/Dr730w/w7PrdGmHTAoGAXnncbBabybRr3qDM1txE\nWt6wmS8RboSgFxuJrLbH4mt0AaX8uXcGKR20Qrj7lxMlCvylBbHEaKEZ2dj5vuHb\n8EKSiJImYKPFwE6QwEEsYNbtlSaEXam7UwweaFANmJxmvTbModXNhmYyqD2S0t83\nSXeV8JrApw7RAJYwkrrBUVM=\n-----END PRIVATE KEY-----\n",
+  "client_email": "ozon-parsim@ozon-parser-479214.iam.gserviceaccount.com",
+  "client_id": "108901221576795388071",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/ozon-parsim%40ozon-parser-479214.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
